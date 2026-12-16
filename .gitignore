@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Schutz vor versehentlich hochgeladenen Kundendaten
+*.txt
+*.log
+*.csv
+*.docx
+*.xlsx
+*.pdf
+kundendaten/
+
+# System und Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
