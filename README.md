@@ -118,12 +118,6 @@ git pull
 4. **Ergebnis kopieren** oder **Ergebnis speichern …** anklicken.
 5. Eine Antwort mit Platzhaltern über **Zurückübersetzen …** wieder mit den Originaldaten füllen, solange das Programm geöffnet ist.
 
-## Stand
-
-| Bereich | Status |
-|---|---|
-| Erkennung und Rückübersetzung mit Beispieldaten geprüft | ✅ Erledigt |
-| Sichtprüfung der Oberfläche unter Windows, Linux und macOS | ⬜ Offen |
 
 ## Fehler melden
 
