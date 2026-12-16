@@ -129,6 +129,10 @@ git pull
 
 Bitte ein Issue mit **erfundenen** Beispieldaten anlegen und niemals echte Kundendaten oder Passwörter posten.
 
+## Lizenz
+
+Ich stelle dieses Tool unter der [MIT-Lizenz](LICENSE) zur Verfügung. Es darf auch kommerziell genutzt, verändert und weitergegeben werden, sofern der Lizenz- und Urheberrechtshinweis erhalten bleibt.
+
 ## English summary
 
 Text-Filter & Anonymizer is a single-file desktop app for redacting personal data before sharing tickets, logs, emails or scripts with others or with AI chatbots. It detects names, addresses, phone numbers, IBANs, IP addresses, passwords and more, and replaces them with placeholders such as `[PERSON_1]`. Placeholders can be turned back into the original data while the app is open. It can also keep only code or only selected languages.
